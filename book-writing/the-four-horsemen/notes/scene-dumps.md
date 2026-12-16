@@ -39,3 +39,15 @@ Micaiah's framing, near-verbatim:
 > After this he doesn't talk his way into the Que interview. He stumbles into it. This time Que is fascinating. His offer is a mystery, alluring. It catches him.
 
 Sequence implied: restaurant scene (night) → Gable interview next morning (Nick's friend set it up; Ryan drags himself in, throws it cocky) → Nick confrontation (the "I can't do it" scene) → Ryan STUMBLES into Capital Investments/Que (not a conquest, not talking his way in) → Que's mystery offer catches him.
+
+### DECIDED (Dec 15): The envelope
+
+After the "I can't do it" confrontation, Nick finds something even Ryan can do: **deliver this envelope.** The errand puts Ryan in Que's office.
+
+- Nick's firm connects to Capital Investments somewhere (the envelope's reason to exist).
+- The humiliation gradient: Nick's faith downgrades from "I got you an interview" to "deliver this envelope" — and the bottom rung is the trapdoor into the machine.
+- Nick, the rules guy, trying to save Ryan with the smallest possible job, is the one who delivers him to the wolf's den. NICK SENT HIM THERE. That's Nick's wound for the whole book (replaces/outranks "I vouched for him").
+- The first task Ryan ever completes is the one that ends his life as he knows it.
+- The machine runs on paper (confessional folders, coded slips, the spreadsheet). Ryan's first contact with it is carrying its paper — a sealed envelope he never bothers to read, because an envelope can't hold his attention. The one thing he doesn't consume is the thing that consumes him.
+
+Open: what's in the envelope (mundane, or a later-reread seed — possibly tied to Nick's company appearing on Que's spreadsheet); what Ryan does in Que's office that makes Que look twice.
