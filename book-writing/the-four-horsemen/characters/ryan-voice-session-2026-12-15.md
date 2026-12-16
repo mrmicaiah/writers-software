@@ -23,14 +23,17 @@ Micaiah played Ryan in a live interview (Claude as interviewer). His Ryan lines,
 
 ---
 
-## THE BIG FIND: Oliver the Wolf is Ryan's mind
+## WORKING INTERPRETATION (noted Dec 15 — provisional, revisit in a planning session): Oliver the Wolf is Ryan's mind
+
+Micaiah's call: "note it as that for now." Treat as the working reading; don't let it harden into canon without a planning-session lock.
 
 The father's bedtime story describes a creature whose hunger terrorizes the woods, that can't eat grass, that is no match for its own hunger when it strikes. The wolf was never out in the woods — the father was describing the thing he could see in his son's skull. The story was instructions: find the farmer; feed it before it feeds.
 
 - Que becomes the farmer with the bag of steaks (feeds the hunger on schedule).
-- "You can be the wolf, the little girl, or the farmer" — Ryan's been carrying the wolf internally the whole time; the question "what am I" and the hunger are the same problem.
+- "You can be the wolf, the little girl, or the farmer" — Ryan's been carrying the wolf internally the whole time; "what am I" and the hunger are the same problem.
 - The cafeteria ending re-read: not the monster finally eating — the monster being DOMESTICATED. The professor's chair is the farmer's job: feeding it on schedule, forever.
 - Emily's design requirement: she must be unfinishable to him — the pairing that doesn't feel like dying, the first contradiction his cosmology can't digest.
+- Style guide rule still applies: the wolf story is never explained on the page. This interpretation steers the writing; no character states it.
 
 ---
 
