@@ -21,3 +21,21 @@ Nick rolled his eyes, "I'm not buying your dinner."
 "Fine. We're not friends." Nick stood up and downed his drink. "See you later." 
 "I walked you right into that one." Ryan laughed. 
 "Go home." Nick called back pushing his way out.
+
+---
+
+## 2026-12-15 — Ryan personality core found + Nick confrontation sketch
+
+Micaiah's framing, near-verbatim:
+
+> His personality. He's not applying himself, he's smart, but somehow nothing interest him. He consumes so fast. Learns so quickly. He knows he needs to get a job, he drags himself in there but his issue catches up again and ends up throwing the interview in a cocky manner.
+>
+> The next day Nick is upset the friend that gave the interview was angry. Ryan screwed up another one.
+>
+> Ryan then says something like "I can't do it." Standing up suddenly, his heart racing. "The rate at which he was talking, have you met this guy. I mean…"
+>
+> Nick says something like "it's called a job Ryan."
+>
+> After this he doesn't talk his way into the Que interview. He stumbles into it. This time Que is fascinating. His offer is a mystery, alluring. It catches him.
+
+Sequence implied: restaurant scene (night) → Gable interview next morning (Nick's friend set it up; Ryan drags himself in, throws it cocky) → Nick confrontation (the "I can't do it" scene) → Ryan STUMBLES into Capital Investments/Que (not a conquest, not talking his way in) → Que's mystery offer catches him.
